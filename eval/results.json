@@ -1,0 +1,259 @@
+{
+  "env": {
+    "machine": "i386",
+    "platform": "macOS-15.7.7-x86_64-i386-64bit",
+    "torch": "2.2.2",
+    "threads": 6,
+    "imgsz": 640,
+    "n_images": 556,
+    "conf_system": 0.6
+  },
+  "models": {
+    "yolov8n.pt": {
+      "map50": 0.6981159512035668,
+      "map50_95": 0.5050874562388398,
+      "per_class": {
+        "person": {
+          "map50": 0.7229877909991707,
+          "map": 0.4793762754239618
+        },
+        "bird": {
+          "map50": 0.4467667610383393,
+          "map": 0.2879525772469099
+        },
+        "cat": {
+          "map50": 0.8663890993630112,
+          "map": 0.6448392119534804
+        },
+        "dog": {
+          "map50": 0.7563201534137464,
+          "map": 0.6081817603310065
+        }
+      },
+      "speed_ms": {
+        "preprocess": 0.7624459820807904,
+        "inference": 111.78540522475794,
+        "loss": 0.00156889387431325,
+        "postprocess": 2.2294425754624685
+      },
+      "image_level": {
+        "person_imgs": 257,
+        "person_hit": 194,
+        "large_person_imgs": 209,
+        "large_person_hit": 176,
+        "cat_dog_imgs": 294,
+        "cat_dog_hit": 200,
+        "person_imgs_with_target_det": 45,
+        "unsafe_fire_imgs": 19,
+        "no_person_imgs": 299,
+        "false_fire_imgs": 0
+      },
+      "image_level_seconds": 52.75796985626221
+    },
+    "yolov8s.pt": {
+      "map50": 0.7465945898030173,
+      "map50_95": 0.5704958167015775,
+      "per_class": {
+        "person": {
+          "map50": 0.7614268078203104,
+          "map": 0.5409581184624199
+        },
+        "bird": {
+          "map50": 0.5312443393885277,
+          "map": 0.35515319044577776
+        },
+        "cat": {
+          "map50": 0.8879188206456057,
+          "map": 0.7126390824259512
+        },
+        "dog": {
+          "map50": 0.8057883913576255,
+          "map": 0.6732328754721612
+        }
+      },
+      "speed_ms": {
+        "preprocess": 0.673627600793506,
+        "inference": 204.49654498917107,
+        "loss": 0.001390712143494848,
+        "postprocess": 2.1856921006435033
+      },
+      "image_level": {
+        "person_imgs": 257,
+        "person_hit": 214,
+        "large_person_imgs": 209,
+        "large_person_hit": 188,
+        "cat_dog_imgs": 294,
+        "cat_dog_hit": 235,
+        "person_imgs_with_target_det": 53,
+        "unsafe_fire_imgs": 13,
+        "no_person_imgs": 299,
+        "false_fire_imgs": 1
+      },
+      "image_level_seconds": 144.77648425102234
+    },
+    "yolov8m.pt": {
+      "map50": 0.7923523718979736,
+      "map50_95": 0.6253758072376705,
+      "per_class": {
+        "person": {
+          "map50": 0.7938979199071072,
+          "map": 0.5856726131569115
+        },
+        "bird": {
+          "map50": 0.5923826575846509,
+          "map": 0.41157866471632404
+        },
+        "cat": {
+          "map50": 0.931170153469218,
+          "map": 0.768621482774932
+        },
+        "dog": {
+          "map50": 0.851958756630918,
+          "map": 0.735630468302514
+        }
+      },
+      "speed_ms": {
+        "preprocess": 0.8104738038278326,
+        "inference": 462.0528246780281,
+        "loss": 0.0013731996070890076,
+        "postprocess": 2.8660788326999493
+      },
+      "image_level": {
+        "person_imgs": 257,
+        "person_hit": 222,
+        "large_person_imgs": 209,
+        "large_person_hit": 193,
+        "cat_dog_imgs": 294,
+        "cat_dog_hit": 246,
+        "person_imgs_with_target_det": 61,
+        "unsafe_fire_imgs": 12,
+        "no_person_imgs": 299,
+        "false_fire_imgs": 0
+      },
+      "image_level_seconds": 229.58599090576172
+    },
+    "yolo11n.pt": {
+      "map50": 0.7196656120536751,
+      "map50_95": 0.5357264592152584,
+      "per_class": {
+        "person": {
+          "map50": 0.7200332864504547,
+          "map": 0.49316631514606774
+        },
+        "bird": {
+          "map50": 0.4673904730168428,
+          "map": 0.29373047999658247
+        },
+        "cat": {
+          "map50": 0.8872139412485556,
+          "map": 0.7008360771018461
+        },
+        "dog": {
+          "map50": 0.8040247474988471,
+          "map": 0.6551729646165375
+        }
+      },
+      "speed_ms": {
+        "preprocess": 0.47874906288094315,
+        "inference": 83.64112486490104,
+        "loss": 0.0011901187031235036,
+        "postprocess": 1.5880126385133913
+      },
+      "image_level": {
+        "person_imgs": 257,
+        "person_hit": 209,
+        "large_person_imgs": 209,
+        "large_person_hit": 188,
+        "cat_dog_imgs": 294,
+        "cat_dog_hit": 213,
+        "person_imgs_with_target_det": 52,
+        "unsafe_fire_imgs": 13,
+        "no_person_imgs": 299,
+        "false_fire_imgs": 1
+      },
+      "image_level_seconds": 53.507036209106445
+    },
+    "yolo11s.pt": {
+      "map50": 0.7688810514848352,
+      "map50_95": 0.5996160987309713,
+      "per_class": {
+        "person": {
+          "map50": 0.7816404992262732,
+          "map": 0.5606616642401385
+        },
+        "bird": {
+          "map50": 0.5498150691456152,
+          "map": 0.370911167942106
+        },
+        "cat": {
+          "map50": 0.9178790566151585,
+          "map": 0.753616082482612
+        },
+        "dog": {
+          "map50": 0.8261895809522943,
+          "map": 0.7132754802590283
+        }
+      },
+      "speed_ms": {
+        "preprocess": 0.45216389554566344,
+        "inference": 160.61277254855852,
+        "loss": 0.001205255377643219,
+        "postprocess": 1.9282856889188114
+      },
+      "image_level": {
+        "person_imgs": 257,
+        "person_hit": 218,
+        "large_person_imgs": 209,
+        "large_person_hit": 194,
+        "cat_dog_imgs": 294,
+        "cat_dog_hit": 241,
+        "person_imgs_with_target_det": 62,
+        "unsafe_fire_imgs": 9,
+        "no_person_imgs": 299,
+        "false_fire_imgs": 2
+      },
+      "image_level_seconds": 87.51012206077576
+    },
+    "yolo11m.pt": {
+      "map50": 0.7983745329830261,
+      "map50_95": 0.6360109877825527,
+      "per_class": {
+        "person": {
+          "map50": 0.8079501498281166,
+          "map": 0.5971935656874432
+        },
+        "bird": {
+          "map50": 0.5932487576682403,
+          "map": 0.4101458917368799
+        },
+        "cat": {
+          "map50": 0.9349579443926462,
+          "map": 0.7867919907017502
+        },
+        "dog": {
+          "map50": 0.8573412800431012,
+          "map": 0.7499125030041379
+        }
+      },
+      "speed_ms": {
+        "preprocess": 0.45300170500046055,
+        "inference": 388.6773639531502,
+        "loss": 0.001394341720926421,
+        "postprocess": 2.211640890328722
+      },
+      "image_level": {
+        "person_imgs": 257,
+        "person_hit": 221,
+        "large_person_imgs": 209,
+        "large_person_hit": 194,
+        "cat_dog_imgs": 294,
+        "cat_dog_hit": 254,
+        "person_imgs_with_target_det": 67,
+        "unsafe_fire_imgs": 12,
+        "no_person_imgs": 299,
+        "false_fire_imgs": 1
+      },
+      "image_level_seconds": 212.34731698036194
+    }
+  }
+}

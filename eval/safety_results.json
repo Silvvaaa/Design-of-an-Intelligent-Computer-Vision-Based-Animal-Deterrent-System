@@ -1,0 +1,238 @@
+{
+  "thresholds": [
+    0.6,
+    0.5,
+    0.35,
+    0.25
+  ],
+  "models": {
+    "yolov8n.pt": {
+      "0.6": {
+        "person_imgs": 257,
+        "person_hit": 194,
+        "unsafe_fire": 19,
+        "no_person_imgs": 299,
+        "false_person_alarm": 3,
+        "target_imgs": 209,
+        "target_blocked": 3
+      },
+      "0.5": {
+        "person_imgs": 257,
+        "person_hit": 206,
+        "unsafe_fire": 17,
+        "no_person_imgs": 299,
+        "false_person_alarm": 3,
+        "target_imgs": 209,
+        "target_blocked": 3
+      },
+      "0.35": {
+        "person_imgs": 257,
+        "person_hit": 223,
+        "unsafe_fire": 10,
+        "no_person_imgs": 299,
+        "false_person_alarm": 4,
+        "target_imgs": 209,
+        "target_blocked": 4
+      },
+      "0.25": {
+        "person_imgs": 257,
+        "person_hit": 231,
+        "unsafe_fire": 8,
+        "no_person_imgs": 299,
+        "false_person_alarm": 8,
+        "target_imgs": 209,
+        "target_blocked": 4
+      }
+    },
+    "yolov8s.pt": {
+      "0.6": {
+        "person_imgs": 257,
+        "person_hit": 214,
+        "unsafe_fire": 13,
+        "no_person_imgs": 299,
+        "false_person_alarm": 2,
+        "target_imgs": 209,
+        "target_blocked": 1
+      },
+      "0.5": {
+        "person_imgs": 257,
+        "person_hit": 222,
+        "unsafe_fire": 8,
+        "no_person_imgs": 299,
+        "false_person_alarm": 3,
+        "target_imgs": 209,
+        "target_blocked": 1
+      },
+      "0.35": {
+        "person_imgs": 257,
+        "person_hit": 232,
+        "unsafe_fire": 4,
+        "no_person_imgs": 299,
+        "false_person_alarm": 6,
+        "target_imgs": 209,
+        "target_blocked": 4
+      },
+      "0.25": {
+        "person_imgs": 257,
+        "person_hit": 237,
+        "unsafe_fire": 3,
+        "no_person_imgs": 299,
+        "false_person_alarm": 9,
+        "target_imgs": 209,
+        "target_blocked": 6
+      }
+    },
+    "yolov8m.pt": {
+      "0.6": {
+        "person_imgs": 257,
+        "person_hit": 222,
+        "unsafe_fire": 12,
+        "no_person_imgs": 299,
+        "false_person_alarm": 4,
+        "target_imgs": 209,
+        "target_blocked": 4
+      },
+      "0.5": {
+        "person_imgs": 257,
+        "person_hit": 227,
+        "unsafe_fire": 11,
+        "no_person_imgs": 299,
+        "false_person_alarm": 4,
+        "target_imgs": 209,
+        "target_blocked": 4
+      },
+      "0.35": {
+        "person_imgs": 257,
+        "person_hit": 235,
+        "unsafe_fire": 9,
+        "no_person_imgs": 299,
+        "false_person_alarm": 6,
+        "target_imgs": 209,
+        "target_blocked": 6
+      },
+      "0.25": {
+        "person_imgs": 257,
+        "person_hit": 239,
+        "unsafe_fire": 6,
+        "no_person_imgs": 299,
+        "false_person_alarm": 8,
+        "target_imgs": 209,
+        "target_blocked": 7
+      }
+    },
+    "yolo11n.pt": {
+      "0.6": {
+        "person_imgs": 257,
+        "person_hit": 209,
+        "unsafe_fire": 13,
+        "no_person_imgs": 299,
+        "false_person_alarm": 0,
+        "target_imgs": 209,
+        "target_blocked": 0
+      },
+      "0.5": {
+        "person_imgs": 257,
+        "person_hit": 216,
+        "unsafe_fire": 10,
+        "no_person_imgs": 299,
+        "false_person_alarm": 1,
+        "target_imgs": 209,
+        "target_blocked": 0
+      },
+      "0.35": {
+        "person_imgs": 257,
+        "person_hit": 230,
+        "unsafe_fire": 8,
+        "no_person_imgs": 299,
+        "false_person_alarm": 5,
+        "target_imgs": 209,
+        "target_blocked": 2
+      },
+      "0.25": {
+        "person_imgs": 257,
+        "person_hit": 236,
+        "unsafe_fire": 5,
+        "no_person_imgs": 299,
+        "false_person_alarm": 8,
+        "target_imgs": 209,
+        "target_blocked": 4
+      }
+    },
+    "yolo11s.pt": {
+      "0.6": {
+        "person_imgs": 257,
+        "person_hit": 218,
+        "unsafe_fire": 9,
+        "no_person_imgs": 299,
+        "false_person_alarm": 3,
+        "target_imgs": 209,
+        "target_blocked": 3
+      },
+      "0.5": {
+        "person_imgs": 257,
+        "person_hit": 222,
+        "unsafe_fire": 9,
+        "no_person_imgs": 299,
+        "false_person_alarm": 5,
+        "target_imgs": 209,
+        "target_blocked": 4
+      },
+      "0.35": {
+        "person_imgs": 257,
+        "person_hit": 233,
+        "unsafe_fire": 5,
+        "no_person_imgs": 299,
+        "false_person_alarm": 7,
+        "target_imgs": 209,
+        "target_blocked": 6
+      },
+      "0.25": {
+        "person_imgs": 257,
+        "person_hit": 238,
+        "unsafe_fire": 3,
+        "no_person_imgs": 299,
+        "false_person_alarm": 7,
+        "target_imgs": 209,
+        "target_blocked": 6
+      }
+    },
+    "yolo11m.pt": {
+      "0.6": {
+        "person_imgs": 257,
+        "person_hit": 221,
+        "unsafe_fire": 12,
+        "no_person_imgs": 299,
+        "false_person_alarm": 3,
+        "target_imgs": 209,
+        "target_blocked": 3
+      },
+      "0.5": {
+        "person_imgs": 257,
+        "person_hit": 229,
+        "unsafe_fire": 9,
+        "no_person_imgs": 299,
+        "false_person_alarm": 3,
+        "target_imgs": 209,
+        "target_blocked": 3
+      },
+      "0.35": {
+        "person_imgs": 257,
+        "person_hit": 236,
+        "unsafe_fire": 6,
+        "no_person_imgs": 299,
+        "false_person_alarm": 4,
+        "target_imgs": 209,
+        "target_blocked": 3
+      },
+      "0.25": {
+        "person_imgs": 257,
+        "person_hit": 242,
+        "unsafe_fire": 5,
+        "no_person_imgs": 299,
+        "false_person_alarm": 7,
+        "target_imgs": 209,
+        "target_blocked": 6
+      }
+    }
+  }
+}
