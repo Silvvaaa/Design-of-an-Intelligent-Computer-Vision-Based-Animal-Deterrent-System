@@ -1,0 +1,7 @@
+# Versions used for the measurements in the thesis (Ultralytics 8.4.250, PyTorch 2.2.2)
+torch==2.2.2
+torchvision==0.17.2
+ultralytics==8.4.250
+numpy==1.26.4             # PyTorch 2.2.2 is built against NumPy 1.x
+opencv-python==4.10.0.84  # newer releases require NumPy 2
+pyserial==3.5

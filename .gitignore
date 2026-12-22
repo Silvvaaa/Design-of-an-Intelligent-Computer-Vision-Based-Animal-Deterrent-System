@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# Model weights (downloaded automatically by Ultralytics)
+*.pt
+*.onnx
+runs/
+
+# COCO data and generated subset (eval/prepare_subset.py)
+eval/data/
+eval/subset.yaml
+eval/*.log
+
+# OS
+Thumbs.db
+.DS_Store
